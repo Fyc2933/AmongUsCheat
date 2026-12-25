@@ -1,10 +1,14 @@
 # Among Us 透视小地图 + 一键修复破坏（C++）
 
+[English](README.en.md) | 中文
+
 Steam / Windows 11 版 Among Us 的 C++ 内部辅助。已在本机 **Among Us v19.1s (build 7784)、Unity 2022.3.44f1、Windows 11 x64** 上实测：注入、悬浮菜单、透视小地图、反应堆一键修复均正常。
 
 ![菜单](docs/menu.png)
 
 ![游戏内](docs/ingame.png)
+
+社交预览（1280×640）：[docs/social-preview.png](docs/social-preview.png)
 
 ## 功能
 
