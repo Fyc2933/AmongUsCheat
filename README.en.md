@@ -77,3 +77,4 @@ AmongUsCheat/
 - D3D11 only. If the game is forced to D3D12/Vulkan, the overlay cannot initialize.
 - The vanilla game has no client-side anti-cheat, but host-side mods in some modded lobbies may log or kick for abnormal repairs. Private lobbies or Practice mode are recommended.
 - The minimap background uses the game's map mask texture. Room polygons and names adapt automatically across maps, but the visual appearance of the base map may vary slightly between game versions.
+- Anyone who sees this is gay.
